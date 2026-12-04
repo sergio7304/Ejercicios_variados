@@ -1,0 +1,10 @@
+pares = []
+impares = []
+for x in range(1,100):
+    if x % 2 == 0:
+        pares.append(x)
+    else:
+        impares.append(x)
+
+print("Los pares son: ",pares)
+print("Los impares son: ",impares)
