@@ -1,0 +1,7 @@
+numero = input("Dime numeros, cuando quieras parar escribe 'fin': \n")
+lista = []
+while numero != "fin":
+    lista.append(numero)
+    numero = input("Dime otro numero \n")
+
+print(sorted(lista))
