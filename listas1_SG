@@ -5,3 +5,4 @@ while numero != "fin":
     numero = input("Dime otro numero \n")
 
 print(sorted(lista))
+print(sorted(lista, False))
