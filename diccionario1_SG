@@ -1,0 +1,33 @@
+agenda = {
+    "Jaime": "640 87 23 56",
+    "Oscar": "870 82 65 12",
+    "Elena": "976 38 60 15",
+    "Roberto": "923 30 60 21"
+}
+print(" 1. Añadir un contacto \n","2. Buscar un contacto \n","3. Borrar un contacto \n","4. Listar contactos")
+
+numero = int(input("Marca un número \n"))
+
+if numero == 1:
+    nombre1 = input("Como quieres agregar al contacto \n")
+    numero1 = input("Cual es el numero del contacto \n")
+    set(agenda)
+    agenda["nombre1"] = numero1
+    print(agenda)
+elif numero == 2:
+    busca = input("Dime el nombre del contacto \n")
+    if busca in agenda:
+        print("El numero de ",busca,"es ",agenda.get(busca))
+    else:
+        print("El contacto no esta agregado")
+elif numero == 3:
+    nombre3 = input("Dime el nombre del contacto que quieres eliminar: \n")
+    if nombre3 in agenda:
+        agenda.pop(nombre3)
+        print(agenda)
+    else:
+        print("El contacto no esta o ya ha sido eliminado")
+elif numero == 4:
+    print(agenda)
+else:
+    print("Marca un número dentro de las opciones")
