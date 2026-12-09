@@ -1,0 +1,7 @@
+diccionario = {}
+nom = input("Dime 5 nombres \n")
+nombres = nom.split(",")
+for n in nombres:
+    diccionario[n] = len(n)
+
+print(diccionario)
