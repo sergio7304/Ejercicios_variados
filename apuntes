@@ -7,7 +7,7 @@ str --> texto
 float --> decimales
 bool --> booleanos(true o false)
 
-
+import --> sirve para llamar algunas funciones --> import random
 
 print(nombres[0])
 print(nombres[5])
