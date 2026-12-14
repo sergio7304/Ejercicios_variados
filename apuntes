@@ -1,0 +1,79 @@
+vacia = []  
+notas = [7, 5.25, 9, 10, 4.33, 6.75]
+nombres = ["Iker", "Binxue", "Jorge", "Erick", "Fernando", "Luis", "Adrian"]
+'''
+int --> enteros
+str --> texto
+float --> decimales
+bool --> booleanos(true o false)
+
+
+
+print(nombres[0])
+print(nombres[5])
+tam = len(nombres)
+print(tam)
+print(nombres[-1])
+print(nombres[-2])
+
+numeros = list(range(2,501,2)) --> lista de pares
+letras = list("Python") --> lista con los caracteres de Python (p, y, t, h...)
+notasAlumnos = [0]*17 --> lista con un caracter multiplicado(todo ceros)
+
+for --> for x in *lista* --> sirve para que recorra la lista con una variavble llamada x que se puede usar mas tarde
+            if x < 5:
+for --> for x in range --> establece una condición si un elemento esta dentro de un rango
+for --> for x in lista: --> se puede usar sin la variable, para que haga algo repetidamente por cada elemento de la lista
+            if "u" in lista:
+
+rango --> decenas = list(range(10,101,10)) --> va desde 10 hasta 100 contando de 10 en 10
+rango --> print(decenas[1:4]) --> rango de caracteres que saca (20, 30, 40)
+rango --> print(decenas[:3]) --> rango hasta 3
+saltos de lista --> print(decenas[::2]) --> saca toda la lista pero cada dos objetos de lista(10,30,50,70,90)
+
+append --> añade un numero a la ultima posicion
+insert --> mete un numero en la posicion indicada
+extend --> une dos listas, una detras de otra
+remove --> quita un elemento de la lista, (se pone el numero o caracter de la lista que se quiere eliminar)
+
+pop --> decenas.pop --> elimina el ultimo caracter (pop)
+pop --> ultimo = decenas.pop --> si hacemos print ultimo saldra el ultimo elemento, gracias al pop
+pop --> ultimo = decenas.pop(0) --> extrae la posicion que le indicamos, si no indicamos nada extrae el ultimo
+del decenas(1) --> lo mismo que el pop de que borra lo que le dices pero no lo extrae
+del decenas(:) --> elimina toda la lista, queda []
+Esta --> if (x) in decenas: --> sirve para poner condiciones si un elemento esta en la lista
+No esta --> if (x) not in decenas --> sirve para poner condiciones si un elemento no esta en una lista
+
+print(10 in decenas) --> saca true por que si que esta
+print(11 in decenas) --> saca False por que no esta 
+print(letras.index("P")) --> muestra la primera P (mayuscula) en Python
+print(letras.count("o")) --> muestra la cantidad de veces que sale una o (minuscula) en Python 
+
+ordenado = sorted(letras) --> ordena las letras en orden alfabetico, primero los espacios, luego las mayusculas y luego las minusculas, ([P,h,n,o,t,y]), tambien funciona con numeros
+sort--> decenas.sort(x) --> ordena una lista permanentemente, no devuelve un valor
+revertido --> letras.sort(reverse=true) --> revierte el orden
+
+
+print(type(decenas[45]))--> nos dice el tipo de valor que hemos metido(int,str,float)
+if isinstance(x, bool) ---> hace lo que le dices si es del tipo de valor indicado
+
+min, max, sum, len --> minimo, maximo, suma de todo, longitud
+all, any --> todo, cualquiera
+funcion index(decenas.index) --> sirve para coordinar dos listas, decenas.index(min(lista)) esto indica en la lista de decenas la posición que cruza con el minimo en lista, ejemplo en weather.py
+
+diccionario --> dict = {
+                        "nombre: ana",
+                        edad: 28} --> se usa para encadenar datos y tener diferentes tipos de datos unidos, (si pido la edad de ana o el nombre de alguien segun la edad)
+strip --> decenas.strip(" ") --> elimina los espacios al principio y al final de cada palabra
+split --> decenas.split(" ") --> parte la cadena a partir de cada espacio
+items --> decenas.items() --> sirve para recorrer una lista dentro de un for
+set --> set(decenas) --> cambia que sea una lista y pasa a considerarse conjunto, sirve para usar union o intersection
+union --> decenas.union(x) --> recoge todos los elementos que no sean repetidos en ambas listas y los crea en la primera lista nombrada (decenas)
+intersect --> decenas.intersect(x) --> te enseña los elementos que estan en ambas listas
+
+
+Diccionarios --> revisar tarea puntaje.py para entenderlo mejor
+Key --> max(lista, key=diccionario.get --> guarda claves en los diccionarios para sacar datos mas facilmente
+Añadir --> diccionario["clave"] = valor --> es como el append en las listas, consultar diccionarios1_SG.py para entenderlo
+Borrar --> diccionario.pop(clave)
+'''
