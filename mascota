@@ -1,0 +1,45 @@
+import random
+class mascota:
+    def __init__(self, nombre):
+        self.nombre = nombre
+        self.energia = 50
+        self.hambre = 50
+
+    def comer(self):
+        self.hambre = self.hambre - random.randint(10, 25)
+        if self.hambre < 0:
+            self.hambre = 0
+        print("Tienes", self.hambre,"hambre")
+
+    def jugar(self):
+        if self.energia >=20:
+          self.energia = self.energia - 20
+          self.hambre = self.hambre + 15
+          print("Energia",self.energia)
+          print("Hambre :",self.hambre)
+        else:
+            print("Tu mascota esta muy cansada para jugar")
+
+    def estado(self):
+        print("Nombre: ",self.nombre)
+        print("Energia: ",self.energia)
+        print("Hambre: ",self.hambre)
+    
+
+mi_mascota = input("Ponle nombre a tu mascota \n")
+eleccion = int(input("Elije una acción: \n""1. Comer\n""2. Jugar\n""3. Ver estado\n""4. Salir\n"))
+M = mascota(mi_mascota)
+while True:
+    if eleccion == 1:
+        M.comer()
+        eleccion = int(input("Elige otra opción\n"))
+    elif eleccion == 2:
+        M.jugar()
+        eleccion = int(input("Elige otra opción\n"))
+    elif eleccion == 3:
+        M.estado()
+        eleccion = int(input("Elige otra opción\n"))    
+    elif eleccion == 4:
+        break
+    else:
+        eleccion = int(input("Introduce una opción valida"))
